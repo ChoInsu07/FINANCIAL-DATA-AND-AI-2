@@ -1,0 +1,19 @@
+{
+  "version": "v3_desc_type_amount_weak",
+  "rule": "weak_conditional_(src_type,dst_type,amount_bucket)_shared_pool",
+  "n": 122149,
+  "hard_failures": [],
+  "warnings": [
+    "description_only_auc_above_0_55"
+  ],
+  "n_unique_descriptions": 26,
+  "forbidden_hits": {},
+  "outside_pool_count": 0,
+  "outside_pool_examples": [],
+  "max_lift_y1_over_y0": 1.2911835784507006,
+  "min_lift_y1_over_y0": 0.6866559080712356,
+  "exclusive_to_y0": [],
+  "exclusive_to_y1": [],
+  "desc_only_eval_auc": 0.5512047773977365,
+  "l1_dist_y0_y1": 0.15977375086543427
+}

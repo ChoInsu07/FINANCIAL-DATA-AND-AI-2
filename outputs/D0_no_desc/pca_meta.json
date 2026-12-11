@@ -1,0 +1,8 @@
+{
+  "experiment": "D0_no_desc",
+  "pca_n": 16,
+  "fit_rows": 97719,
+  "explained_variance_ratio_sum": 0.9913142919540405,
+  "emb_dim": 384,
+  "seed": 42
+}

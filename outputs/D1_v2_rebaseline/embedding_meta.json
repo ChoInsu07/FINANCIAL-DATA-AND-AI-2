@@ -1,0 +1,8 @@
+{
+  "experiment": "D1_v2_rebaseline",
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "n_rows": 122149,
+  "emb_dim": 384,
+  "normalize_embeddings": true,
+  "seed": 42
+}

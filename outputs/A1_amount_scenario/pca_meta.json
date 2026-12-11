@@ -1,0 +1,8 @@
+{
+  "experiment": "A1_amount_scenario",
+  "pca_n": 16,
+  "fit_rows": 97719,
+  "explained_variance_ratio_sum": 0.9595094919204712,
+  "emb_dim": 384,
+  "seed": 42
+}

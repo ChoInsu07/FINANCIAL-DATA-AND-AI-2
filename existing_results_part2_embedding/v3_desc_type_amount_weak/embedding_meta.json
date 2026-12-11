@@ -1,0 +1,9 @@
+{
+  "version": "v3_desc_type_amount_weak",
+  "desc_rule": "weak_conditional_(src_type,dst_type,amount_bucket)_shared_pool",
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "normalize_embeddings": true,
+  "n_rows": 122149,
+  "emb_dim": 384,
+  "seed": 42
+}

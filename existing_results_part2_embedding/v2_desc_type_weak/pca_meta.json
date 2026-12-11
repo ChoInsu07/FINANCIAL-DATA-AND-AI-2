@@ -1,0 +1,6 @@
+{
+  "pca_n": 32,
+  "fit_rows": 97719,
+  "explained_variance_ratio_sum": 0.9675008058547974,
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+}

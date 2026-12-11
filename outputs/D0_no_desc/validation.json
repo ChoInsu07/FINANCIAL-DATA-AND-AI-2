@@ -1,0 +1,24 @@
+{
+  "experiment": "D0_no_desc",
+  "description_rule": "Remove purpose description slot; keep observed account/time/amount context only.",
+  "label_used_in_generation": false,
+  "n": 122149,
+  "hard_failures": [],
+  "warnings": [
+    "desc_only_auc_not_applicable_constant_description"
+  ],
+  "n_unique_description": 1,
+  "top_description_share": 1.0,
+  "max_lift_y1_over_y0": 1.0,
+  "l1_dist_y0_y1": 0.0,
+  "desc_only_auc_eval": null,
+  "desc_only_auc_note": "constant_description",
+  "summary": {
+    "pass": true,
+    "n_warnings": 1,
+    "gate_pass": true,
+    "integrity_pass": true
+  },
+  "integrity_failures": [],
+  "gate_failures_non_integrity": []
+}

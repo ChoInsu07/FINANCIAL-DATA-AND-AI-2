@@ -1,0 +1,8 @@
+{
+  "experiment": "R1_fact_context",
+  "pca_n": 16,
+  "fit_rows": 97719,
+  "explained_variance_ratio_sum": 0.9547771215438843,
+  "emb_dim": 384,
+  "seed": 42
+}

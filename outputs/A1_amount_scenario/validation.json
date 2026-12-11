@@ -1,0 +1,27 @@
+{
+  "experiment": "A1_amount_scenario",
+  "description_rule": "Map amount_bucket -> common everyday purpose pool; deterministic hash. NO label used.",
+  "label_used_in_generation": false,
+  "n": 122149,
+  "hard_failures": [
+    "desc_only_auc_above_0_60"
+  ],
+  "warnings": [
+    "max_lift_y1_over_y0_above_1_3"
+  ],
+  "n_unique_description": 21,
+  "top_description_share": 0.1159239944657754,
+  "max_lift_y1_over_y0": 9.610132088787784,
+  "l1_dist_y0_y1": 1.1948521515706843,
+  "desc_only_auc_eval": 0.8822968303381294,
+  "summary": {
+    "pass": false,
+    "n_warnings": 1,
+    "gate_pass": false,
+    "integrity_pass": true
+  },
+  "integrity_failures": [],
+  "gate_failures_non_integrity": [
+    "desc_only_auc_above_0_60"
+  ]
+}

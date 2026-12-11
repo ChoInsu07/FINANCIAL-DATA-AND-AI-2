@@ -1,0 +1,3 @@
+experiment,emb_pca_feature_count,emb_pca_gain_sum,total_gain_sum,emb_pca_gain_share_pct,emb_pca_in_top30,emb_pca_gain_share_top30_pct
+D0_no_desc,16,4422.536360554397,148439.02018964663,2.9793624041065057,1.0,0.3062031152619859
+T2_v2_hash_deterministic,16,8430.466574881226,148608.27908173762,5.672945428729643,5.0,2.1993380094979984

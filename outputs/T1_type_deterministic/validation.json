@@ -1,0 +1,23 @@
+{
+  "experiment": "T1_type_deterministic",
+  "description_rule": "One fixed purpose per (src_type,dst_type), label-agnostic, no randomness.",
+  "label_used_in_generation": false,
+  "n": 122149,
+  "hard_failures": [],
+  "warnings": [
+    "max_lift_y1_over_y0_above_1_3"
+  ],
+  "n_unique_description": 9,
+  "top_description_share": 0.614757386470622,
+  "max_lift_y1_over_y0": 1.5687007246701905,
+  "l1_dist_y0_y1": 0.037492155916761465,
+  "desc_only_auc_eval": 0.4408128908656893,
+  "summary": {
+    "pass": true,
+    "n_warnings": 1,
+    "gate_pass": true,
+    "integrity_pass": true
+  },
+  "integrity_failures": [],
+  "gate_failures_non_integrity": []
+}

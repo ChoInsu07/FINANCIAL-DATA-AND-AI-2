@@ -1,0 +1,23 @@
+{
+  "experiment": "D1_v2_rebaseline",
+  "description_rule": "Reproduce v2 weak type-conditional description but use the PCA_N selected in step 1.",
+  "label_used_in_generation": false,
+  "n": 122149,
+  "hard_failures": [],
+  "warnings": [
+    "max_lift_y1_over_y0_above_1_3"
+  ],
+  "n_unique_description": 30,
+  "top_description_share": 0.0420388214393896,
+  "max_lift_y1_over_y0": 1.457304250752928,
+  "l1_dist_y0_y1": 0.088561868171249,
+  "desc_only_auc_eval": 0.4959045087587577,
+  "summary": {
+    "pass": true,
+    "n_warnings": 1,
+    "gate_pass": true,
+    "integrity_pass": true
+  },
+  "integrity_failures": [],
+  "gate_failures_non_integrity": []
+}

@@ -1,0 +1,8 @@
+{
+  "experiment": "T1_type_deterministic",
+  "pca_n": 16,
+  "fit_rows": 97719,
+  "explained_variance_ratio_sum": 0.9825962781906128,
+  "emb_dim": 384,
+  "seed": 42
+}

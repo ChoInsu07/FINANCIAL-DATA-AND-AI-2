@@ -1,0 +1,4 @@
+group,count,tp,fp,sum_amount_tp
+only_d0,206,4,202,22784000.0
+only_t2,206,7,199,37732500.0
+intersection,794,420,374,2572303900.0
